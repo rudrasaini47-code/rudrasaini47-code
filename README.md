@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1>Hi, I'm Rudra </h1>
 
-<!--
-**rudrasaini47-code/rudrasaini47-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Field of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Embedded systems & hardware design (PCBs, microcontrollers, sensors)
+- Machine learning,Data Science and VLSI Design
+- Bridging the gap between physical hardware and intelligent software
+
+### 🛠️ Tools & Technologies
+
+`C / C++` · `Python` · `TensorFlow` · `Verilog/VHDL` · `KiCad` · `Arduino | ESP32` · `Linux`
+
+### 📌 Featured Projects
+
+- **[Real Time Water Leak Detection](https://github.com/rudrasaini47-code/Real-Time-Water-leak-detector)** — Using the YF-S201 sensor , detect the water flow inside a pipe and inform any leak .
+
+
