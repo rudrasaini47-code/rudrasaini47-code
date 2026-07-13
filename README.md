@@ -1,5 +1,4 @@
 <h1>Hi, I'm Rudra </h1>
-
 ---
 
 ### Field of Interest
@@ -14,6 +13,6 @@
 
 ###  Featured Projects
 
-- **[Real Time Water Leak Detection](https://github.com/rudrasaini47-code/Real-Time-Water-leak-detector)** — Using the YF-S201 sensor , detect the water flow inside a pipe and inform any leak .
+- **[Real Time Water Leak Detection](https://github.com/rudrasaini47-code/Real-Time-Water-leak-detector)** — Using the YF-S201 sensor , detect the water flow inside a pipe and inform any leak . Also includes a custom PCB design for this setup.
 
 
